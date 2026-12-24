@@ -1,0 +1,33 @@
+title: Jeremy Cho
+description: Data Science @ UC San Diego — portfolio, projects, and resume.
+theme: just-the-docs
+
+url: https://jecdsc.github.io
+
+# Just the Docs' default light color scheme
+color_scheme: light
+
+aux_links:
+  GitHub: https://github.com/jecDSC
+aux_links_new_tab: true
+
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+footer_content: "© Jeremy Cho · Built with <a href=\"https://just-the-docs.com\">Just the Docs</a>."
+
+callouts:
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: blue
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
