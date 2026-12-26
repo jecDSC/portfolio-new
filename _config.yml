@@ -4,14 +4,14 @@ theme: just-the-docs
 
 url: https://jecdsc.github.io
 
-# Just the Docs' default light color scheme
-color_scheme: light
+# Same color scheme as tome-of-heroes-site (switch to "light" for Just the Docs' default)
+color_scheme: dark
 
 aux_links:
   GitHub: https://github.com/jecDSC
 aux_links_new_tab: true
 
-search_enabled: true
+search_enabled: false
 heading_anchors: true
 back_to_top: true
 back_to_top_text: "Back to top"

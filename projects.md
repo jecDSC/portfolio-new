@@ -29,6 +29,7 @@ A passion project for the mobile game Fire Emblem Heroes. I built a **publicly a
 [Website](https://jecdsc.github.io/tome-of-heroes-site/){: .btn .btn-primary }
 [Dataset repo](https://github.com/jecDSC/tome-of-heroes){: .btn }
 [Kaggle](https://www.kaggle.com/datasets/snoufoxx/fire-emblem-heroes-dataset){: .btn }
+[Read a sample study](sample-work/speed-ceiling-breaks){: .btn }
 
 ---
 

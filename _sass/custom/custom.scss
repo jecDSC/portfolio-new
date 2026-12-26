@@ -1,0 +1,14 @@
+// Custom styles, loaded after the theme.
+
+// Pin the sidebar to the left edge on wide screens.
+// By default Just the Docs centers the layout and pads the sidebar,
+// which leaves a lot of empty space to the left of the nav.
+@include mq(lg) {
+  .side-bar {
+    width: $nav-width;
+  }
+
+  .side-bar + .main {
+    margin-left: $nav-width;
+  }
+}
